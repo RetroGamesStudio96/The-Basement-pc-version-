@@ -4,3 +4,5 @@ minimum system requirements :   4gb ram  2gb storage  windows 7 or 8
 recommended system requirements:  8gb ram   2gb storage  windows 10 or 11   
 
 'the game is still in development so there might be some bugs '
+
+![image alt] (
